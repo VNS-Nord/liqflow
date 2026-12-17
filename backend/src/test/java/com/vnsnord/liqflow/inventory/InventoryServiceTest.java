@@ -3,6 +3,7 @@ package com.vnsnord.liqflow.inventory;
 import com.vnsnord.liqflow.common.exception.ConflictException;
 import com.vnsnord.liqflow.common.exception.InventoryNotFoundException;
 import com.vnsnord.liqflow.location.Location;
+import com.vnsnord.liqflow.location.LocationAccessService;
 import com.vnsnord.liqflow.location.LocationRepository;
 import com.vnsnord.liqflow.location.LocationType;
 import com.vnsnord.liqflow.product.Product;
@@ -36,6 +37,8 @@ class InventoryServiceTest
     private ProductRepository productRepository;
     @Mock
     private InventoryMapper inventoryMapper;
+    @Mock
+    private LocationAccessService locationAccessService;
     @InjectMocks
     private InventoryService inventoryService;
 
